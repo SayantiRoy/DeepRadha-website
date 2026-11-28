@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 152" role="img" aria-labelledby="t">
+  <title id="t">Keep Your City Clean &amp; Green</title>
+  <defs>
+    <!-- arc for the curved "KEEP YOUR CITY" line -->
+    <path id="arc" d="M12 40 Q80 -4 148 40"/>
+    <linearGradient id="red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f26a2a"/><stop offset="1" stop-color="#d9381e"/>
+    </linearGradient>
+    <linearGradient id="grn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4fb13a"/><stop offset="1" stop-color="#2e8a22"/>
+    </linearGradient>
+  </defs>
+
+  <!-- KEEP YOUR CITY -->
+  <text font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="14" fill="#d9381e">
+    <textPath href="#arc" startOffset="50%" text-anchor="middle" textLength="128" lengthAdjust="spacingAndGlyphs">KEEP YOUR CITY</textPath>
+  </text>
+
+  <!-- Clean: person putting litter in a bin -->
+  <rect x="10" y="40" width="68" height="68" rx="9" fill="url(#red)"/>
+  <g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M28 62 L29 82"/>              <!-- body -->
+    <path d="M29 82 L23 99 M29 82 L36 99"/> <!-- legs -->
+    <path d="M29 67 L44 63"/>              <!-- arm towards the bin -->
+  </g>
+  <circle cx="27.5" cy="53" r="5.5" fill="#fff"/>   <!-- head -->
+  <rect x="45" y="57" width="6" height="6" rx="1" fill="#fff" transform="rotate(20 48 60)"/> <!-- litter -->
+  <path d="M50 72 H70 L67.5 100 H52.5 Z" fill="#fff"/>   <!-- bin -->
+  <rect x="48" y="67" width="24" height="4" rx="1.5" fill="#fff"/>   <!-- lid -->
+  <path d="M56 77 V95 M60 77 V95 M64 77 V95" stroke="#d9381e" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- Green: leaf -->
+  <rect x="82" y="40" width="68" height="68" rx="9" fill="url(#grn)"/>
+  <path d="M96 98 C93 70 112 52 140 49 C141 77 124 98 96 98 Z" fill="#fff"/>
+  <g stroke="#2e8a22" stroke-width="2.2" stroke-linecap="round" fill="none">
+    <path d="M98 96 L134 55"/>
+    <path d="M108 84 L106 72 M116 75 L115 63 M124 66 L124 57 M108 84 L120 84 M116 75 L127 75 M124 66 L132 66"/>
+  </g>
+
+  <!-- CLEAN & GREEN -->
+  <rect x="10" y="116" width="140" height="30" rx="6" fill="#fff" stroke="#2e8a22" stroke-width="3"/>
+  <text x="80" y="137" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="15" fill="#2e8a22" textLength="122" lengthAdjust="spacingAndGlyphs">CLEAN &amp; GREEN</text>
+</svg>

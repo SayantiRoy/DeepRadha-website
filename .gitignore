@@ -1,0 +1,21 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Dependencies and logs (in case you add tooling later)
+node_modules/
+npm-debug.log*
+*.log
+
+# Local environment / secrets
+.env
+.env.*
+
+# Claude Code local settings
+.claude/settings.local.json

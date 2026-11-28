@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>DeepRadha Tea</title>
+  <meta name="claude:viewport-fit-sides" content="cover">
+
+  <!-- ============ SEO basics ============ -->
+  <meta name="description" content="DeepRadha Tea: premium Gold and Premium black tea, packed by Three Leaves Tea Company in Siliguri, Darjeeling. ISO certified and FSSAI licensed. Every sip, a sunrise.">
+  <meta name="theme-color" content="#4a0b14">
+  <link rel="canonical" href="https://www.example.com/">
+
+  <!-- Open Graph / social sharing. Replace example.com with your real domain once it's live. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DeepRadha Tea">
+  <meta property="og:title" content="DeepRadha Tea | Every Sip, a Sunrise">
+  <meta property="og:description" content="Premium DeepRadha Gold and Premium tea from Siliguri, Darjeeling. ISO certified.">
+  <meta property="og:image" content="https://www.example.com/assets/images/deepradha-gold-poster.jpg">
+  <meta property="og:url" content="https://www.example.com/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon: a small inline gold tea leaf (swap for your own favicon file when you have one) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234a0b14'/%3E%3Cpath d='M14 46C14 24 30 14 50 14c0 22-14 36-36 32z' fill='%23e3b65a'/%3E%3Cpath d='M16 44 44 20' stroke='%234a0b14' stroke-width='3'/%3E%3C/svg%3E">
+
+  <!-- Fonts: Cormorant (display), Cinzel (small-caps labels), Mulish (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cinzel+Decorative:wght@700&family=Noto+Serif+Bengali:wght@500&family=Noto+Serif+Devanagari:wght@500&family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&family=Mulish:wght@400;600;700&display=swap">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ Sticky header ============ -->
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home" aria-label="DeepRadha Tea, back to top">
+        <img src="assets/images/sks-logo.png" alt="S.K's logo" width="177" height="128">
+      </a>
+      <button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-bars" aria-hidden="true"></span>
+        <span class="menu-label">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#products">Our Teas</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <!-- Gold line that fills as you scroll down the page -->
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO: animated sunrise over the hills ============
+         Layers are built from code (no images). Back to front:
+         sky gradient, sun glow, far clouds, far ridge, mid ridge, mist, near ridge,
+         near clouds, tea-garden foreground with trees, birds, floating light motes.
+         Mountain/tree shapes are generated in assets/js/main.js. -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="scene" id="scene" aria-hidden="true">
+        <div class="sky"></div>
+        <!-- Sun: glow, core, and two counter-rotating rings of golden beams -->
+        <div class="sun">
+          <span class="sun-rays"></span>
+          <span class="sun-beams beams-a"></span>
+          <span class="sun-beams beams-b"></span>
+          <span class="sun-core"></span>
+        </div>
+
+        <div class="layer clouds clouds-far" data-depth="0.08">
+          <span class="cloud c1"></span><span class="cloud c2"></span><span class="cloud c3"></span>
+        </div>
+
+        <div class="layer ridge" data-depth="0.12" data-ridge="far"></div>
+        <div class="layer ridge" data-depth="0.22" data-ridge="mid"></div>
+
+        <div class="layer mist mist-a" data-depth="0.26"></div>
+
+        <!-- Light shafts: long golden rays falling from the sun over the hills -->
+        <div class="shafts">
+          <span style="--a:-58deg; --w:90px;  --d:11s; --o:-2s"></span>
+          <span style="--a:-38deg; --w:150px; --d:14s; --o:-7s"></span>
+          <span style="--a:-20deg; --w:70px;  --d:9s;  --o:-4s"></span>
+          <span style="--a:-4deg;  --w:120px; --d:16s; --o:-11s"></span>
+          <span style="--a:14deg;  --w:80px;  --d:10s; --o:-1s"></span>
+          <span style="--a:30deg;  --w:160px; --d:13s; --o:-6s"></span>
+          <span style="--a:48deg;  --w:100px; --d:12s; --o:-9s"></span>
+          <span style="--a:64deg;  --w:70px;  --d:15s; --o:-3s"></span>
+        </div>
+
+        <div class="layer ridge" data-depth="0.36" data-ridge="near"></div>
+
+        <div class="layer clouds clouds-near" data-depth="0.4">
+          <span class="cloud c4"></span><span class="cloud c5"></span>
+        </div>
+
+        <div class="layer mist mist-b" data-depth="0.45"></div>
+
+        <div class="layer ridge" data-depth="0.6" data-ridge="garden"></div>
+
+        <div class="birds" id="birds"></div>
+        <div class="motes" id="motes"></div>
+        <div class="hero-vignette"></div>
+      </div>
+
+      <div class="wrap hero-content">
+        <p class="eyebrow">Three Leaves Tea Company · Siliguri, Darjeeling</p>
+        <!-- Transparent wordmark drawn with type + gold gradient (no background plate).
+             The emblem is "two leaves and a bud", the classic tea plucking standard. -->
+        <h1 id="hero-title" class="wordmark">
+          <svg class="wm-emblem" viewBox="0 0 64 44" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="wm-gold" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#fff4cf"/>
+                <stop offset=".45" stop-color="#f0c96e"/>
+                <stop offset="1" stop-color="#b07a2c"/>
+              </linearGradient>
+            </defs>
+            <path d="M32 40C31 28 32 14 32 2c4 8 5 20 0 38z" fill="url(#wm-gold)"/>
+            <path d="M30 40C22 34 10 32 2 22c12-2 24 4 28 18z" fill="url(#wm-gold)"/>
+            <path d="M34 40c8-6 20-8 28-18-12-2-24 4-28 18z" fill="url(#wm-gold)"/>
+            <path d="M30 40 8 25M34 40l22-15" stroke="#7a1a22" stroke-width=".8" opacity=".55"/>
+          </svg>
+          <span class="wm-name"><span class="wm-cap">D</span>eep<span class="wm-cap">R</span>adha<sup class="wm-tm">™</sup></span>
+          <span class="wm-tea"><span class="wm-rule" aria-hidden="true"></span>TEA<span class="wm-rule" aria-hidden="true"></span></span>
+        </h1>
+        <p class="tagline">Every Sip, a Sunrise.</p>
+        <p class="hero-sub">Bold, golden-liquored black tea, packed fresh in the foothills of the Himalayas.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#products">Discover Our Teas</a>
+          <a class="btn btn-ghost" href="#contact">Become a Stockist</a>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to About"><span class="cue-mouse"><span class="cue-dot"></span></span><span class="cue-text">Scroll</span></a>
+    </section>
+
+    <!-- ============ Trust strip ============ -->
+    <section class="trust" aria-label="Certifications">
+      <div class="wrap trust-inner">
+        <div class="trust-item"><span class="trust-k">ISO Certified</span><span class="trust-v">Food safety standards</span></div>
+        <div class="trust-item"><span class="trust-k">FSSAI</span><span class="trust-v">Licensed manufacturer</span></div>
+        <div class="trust-item"><span class="trust-k">100% Vegetarian</span><span class="trust-v">Green dot on every pack</span></div>
+        <div class="trust-item"><span class="trust-k">Make in India</span><span class="trust-v">Packed in Siliguri</span></div>
+      </div>
+    </section>
+
+    <!-- Ticker ribbon: scrolls sideways, speeds up and reverses with page scroll -->
+    <div class="ribbon ribbon-gold" data-dir="1" aria-hidden="true">
+      <div class="rb-track"><div class="rb-group"><span class="rb-item">Freshness in Every Cup</span><span class="rb-dot" aria-hidden="true"></span><span class="rb-item">Pure Tea for Greater Refreshment</span><span class="rb-dot" aria-hidden="true"></span><span class="rb-item">ISO Certified</span><span class="rb-dot" aria-hidden="true"></span><span class="rb-item">Packed in Siliguri, Darjeeling</span><span class="rb-dot" aria-hidden="true"></span><span class="rb-item">Every Sip, a Sunrise</span><span class="rb-dot" aria-hidden="true"></span></div></div>
+    </div>
+
+    <!-- ============ About ============ -->
+    <section class="section page about" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div class="about-text">
+          <p class="eyebrow">Our Story</p>
+          <h2 id="about-title">A cup that begins where the hills meet the morning</h2>
+          <p>DeepRadha is a tea brand from <strong>Three Leaves Tea Company</strong>, based in Milanpally, Siliguri, in the Darjeeling district of West Bengal. Siliguri sits at the gateway to India's great tea country, with the gardens of Darjeeling, the Dooars and Terai close by.</p>
+          <p>We select leaf for strength, colour and aroma, then blend and pack it under ISO-certified food-safety standards. The result is a tea that brews a bright, full-bodied cup, ready for milk and sugar or perfectly good on its own.</p>
+          <p>The name carries two ideas close to our hearts: <em>Deep</em>, the lamp that welcomes the day, and <em>Radha</em>, devotion and grace. We want every pack to bring a little of both to your kitchen.</p>
+        </div>
+        <aside class="about-card" aria-label="Brand values">
+          <h3>What we stand for</h3>
+          <dl class="values">
+            <div><dt>Freshness</dt><dd>Sealed packs that hold aroma from our unit to your cup.</dd></div>
+            <div><dt>Purity</dt><dd>Pure tea, no added colour, no fillers.</dd></div>
+            <div><dt>Consistency</dt><dd>The same strong, golden cup in every pack.</dd></div>
+            <div><dt>Care</dt><dd>Clean, green packing practices we're proud of.</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ 30 Years banner ============ -->
+    <section class="section page legacy" id="legacy" aria-labelledby="legacy-title">
+      <div class="wrap">
+        <div class="legacy-frame">
+          <span class="corner tl" aria-hidden="true"></span><span class="corner tr" aria-hidden="true"></span>
+          <span class="corner bl" aria-hidden="true"></span><span class="corner br" aria-hidden="true"></span>
+          <p class="eyebrow">A Legacy of Taste</p>
+          <h2 id="legacy-title" class="legacy-head">
+            <svg class="laurel" viewBox="0 0 80 124" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="lw-l-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0c2"/><stop offset=".5" stop-color="#e3b65a"/><stop offset="1" stop-color="#a8742a"/></linearGradient>
+                <path id="lw-l-leaf" d="M0 0C4-6 12-8 18-6C12-1 6 1 0 0z" fill="url(#lw-l-g)"/>
+              </defs>
+              <path d="M49.6 107.1A48 48 0 0 1 57.7 14.7" fill="none" stroke="url(#lw-l-g)" stroke-width="1.6" stroke-linecap="round"/>
+              <use href="#lw-l-leaf" transform="translate(49.6 107.1) rotate(-195.0)"/>
+              <use href="#lw-l-leaf" transform="translate(49.6 107.1) rotate(-125.0) scale(.8)"/>
+              <use href="#lw-l-leaf" transform="translate(36.0 99.4) rotate(-176.3)"/>
+              <use href="#lw-l-leaf" transform="translate(36.0 99.4) rotate(-106.3) scale(.8)"/>
+              <use href="#lw-l-leaf" transform="translate(25.5 87.8) rotate(-157.5)"/>
+              <use href="#lw-l-leaf" transform="translate(25.5 87.8) rotate(-87.5) scale(.8)"/>
+              <use href="#lw-l-leaf" transform="translate(19.4 73.4) rotate(-138.8)"/>
+              <use href="#lw-l-leaf" transform="translate(19.4 73.4) rotate(-68.8) scale(.8)"/>
+              <use href="#lw-l-leaf" transform="translate(18.2 57.8) rotate(-120.0)"/>
+              <use href="#lw-l-leaf" transform="translate(18.2 57.8) rotate(-50.0) scale(.8)"/>
+              <use href="#lw-l-leaf" transform="translate(22.1 42.7) rotate(-101.3)"/>
+              <use href="#lw-l-leaf" transform="translate(22.1 42.7) rotate(-31.3) scale(.8)"/>
+              <use href="#lw-l-leaf" transform="translate(30.6 29.6) rotate(-82.5)"/>
+              <use href="#lw-l-leaf" transform="translate(30.6 29.6) rotate(-12.5) scale(.8)"/>
+              <use href="#lw-l-leaf" transform="translate(42.9 19.9) rotate(-63.8)"/>
+              <use href="#lw-l-leaf" transform="translate(42.9 19.9) rotate(6.3) scale(.8)"/>
+              <use href="#lw-l-leaf" transform="translate(57.7 14.7) rotate(-45.0)"/>
+              <use href="#lw-l-leaf" transform="translate(57.7 14.7) rotate(25.0) scale(.8)"/>
+            </svg>
+            <span class="legacy-num"><span class="count" data-to="30">30</span></span>
+            <span class="laurel-flip"><svg class="laurel" viewBox="0 0 80 124" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="lw-r-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0c2"/><stop offset=".5" stop-color="#e3b65a"/><stop offset="1" stop-color="#a8742a"/></linearGradient>
+                <path id="lw-r-leaf" d="M0 0C4-6 12-8 18-6C12-1 6 1 0 0z" fill="url(#lw-r-g)"/>
+              </defs>
+              <path d="M49.6 107.1A48 48 0 0 1 57.7 14.7" fill="none" stroke="url(#lw-r-g)" stroke-width="1.6" stroke-linecap="round"/>
+              <use href="#lw-r-leaf" transform="translate(49.6 107.1) rotate(-195.0)"/>
+              <use href="#lw-r-leaf" transform="translate(49.6 107.1) rotate(-125.0) scale(.8)"/>
+              <use href="#lw-r-leaf" transform="translate(36.0 99.4) rotate(-176.3)"/>
+              <use href="#lw-r-leaf" transform="translate(36.0 99.4) rotate(-106.3) scale(.8)"/>
+              <use href="#lw-r-leaf" transform="translate(25.5 87.8) rotate(-157.5)"/>
+              <use href="#lw-r-leaf" transform="translate(25.5 87.8) rotate(-87.5) scale(.8)"/>
+              <use href="#lw-r-leaf" transform="translate(19.4 73.4) rotate(-138.8)"/>
+              <use href="#lw-r-leaf" transform="translate(19.4 73.4) rotate(-68.8) scale(.8)"/>
+              <use href="#lw-r-leaf" transform="translate(18.2 57.8) rotate(-120.0)"/>
+              <use href="#lw-r-leaf" transform="translate(18.2 57.8) rotate(-50.0) scale(.8)"/>
+              <use href="#lw-r-leaf" transform="translate(22.1 42.7) rotate(-101.3)"/>
+              <use href="#lw-r-leaf" transform="translate(22.1 42.7) rotate(-31.3) scale(.8)"/>
+              <use href="#lw-r-leaf" transform="translate(30.6 29.6) rotate(-82.5)"/>
+              <use href="#lw-r-leaf" transform="translate(30.6 29.6) rotate(-12.5) scale(.8)"/>
+              <use href="#lw-r-leaf" transform="translate(42.9 19.9) rotate(-63.8)"/>
+              <use href="#lw-r-leaf" transform="translate(42.9 19.9) rotate(6.3) scale(.8)"/>
+              <use href="#lw-r-leaf" transform="translate(57.7 14.7) rotate(-45.0)"/>
+              <use href="#lw-r-leaf" transform="translate(57.7 14.7) rotate(25.0) scale(.8)"/>
+            </svg></span>
+            <span class="visually-hidden">years in business</span>
+          </h2>
+          <p class="legacy-years" aria-hidden="true">Years in Business</p>
+          <!-- Second credential: registered buyers at the tea auctions -->
+          <p class="legacy-badge">
+            <svg class="gavel" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="9.5" y="3" width="10" height="4.6" rx="1.2" transform="rotate(45 14.5 5.3)" fill="currentColor"/>
+              <path d="M12 10.2 4.2 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+              <rect x="12" y="19" width="10" height="2.6" rx="1.1" fill="currentColor"/>
+            </svg>
+            <span>Registered Auction Buyers</span>
+          </p>
+          <div class="legacy-rule" aria-hidden="true"><span></span></div>
+          <p class="legacy-tagline">Thirty years of trust, poured into every cup.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Products ============ -->
+    <section class="section page products" id="products" aria-labelledby="products-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Our Teas</p>
+          <h2 id="products-title">Two blends, one promise of freshness</h2>
+        </div>
+
+        <div class="product-grid">
+          <article class="product">
+            <div class="product-media pack-case">
+              <img src="assets/images/product-premium-250g.png" alt="DeepRadha Premium Tea 250 g pouch, CTC leaf tea, with tea pouring into a glass cup over a tea garden" width="520" height="693" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <p class="product-tag">Everyday favourite</p>
+              <h3>DeepRadha Premium</h3>
+              <p class="product-line">“Freshness in Every Cup.”</p>
+              <p>A brisk, bright and aromatic blend for the daily cup. It brews quickly to a clear, reddish liquor that's lovely black or with a splash of milk.</p>
+              <ul class="notes" aria-label="Tasting notes">
+                <li>Brisk</li><li>Aromatic</li><li>Black or milk</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="product">
+            <div class="product-media pack-case">
+              <img src="assets/images/product-gold-1kg.png" alt="DeepRadha Gold 1 kg tea pouch with the S.K’s mark and a cup of milk tea over sunlit tea hills" width="520" height="664" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <p class="product-tag">Flagship blend</p>
+              <h3>DeepRadha Gold</h3>
+              <p class="product-line">“Pure Tea for Greater Refreshment.”</p>
+              <p>Our richest blend. Strong, malty and deep amber, made for a creamy cup of masala or milk chai that keeps its body to the last sip.</p>
+              <ul class="notes" aria-label="Tasting notes">
+                <li>Malty</li><li>Full-bodied</li><li>Best with milk</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="product product-wide">
+            <div class="product-media">
+              <img src="assets/images/deepradha-pack-range.jpg" alt="The full pack range: a tea jar, an Assam Tea Blend pack, and Premium Tea pouches in 250 g, 500 g and 1 kg" width="1536" height="1024" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <p class="product-tag">For shops &amp; families</p>
+              <h3>Family &amp; Wholesale Packs</h3>
+              <p>Our tea comes in 250 g, 500 g and 1 kg pouches, a resealable jar, and an Assam Tea Blend pack, sized for households, tea stalls, hotels and retailers. Write to us for distributor enquiries.</p>
+              <a class="text-link" href="#contact">Ask about stockist terms →</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Price list: opens a golden pop-up card -->
+        <div class="price-cta">
+          <button class="btn btn-gold" type="button" id="price-open" aria-haspopup="dialog" aria-controls="price-dialog">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4h16v16H4z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 9h8M8 13h8M8 17h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            View Price List
+          </button>
+        </div>
+
+        <!-- Brewing guide: real tea units, a useful extra for buyers -->
+        <div class="brew" aria-labelledby="brew-title">
+          <h3 id="brew-title">The perfect DeepRadha cup</h3>
+          <ol class="brew-steps">
+            <li><span class="brew-num">1 tsp</span><span class="brew-what">tea (about 2.5 g) per 150 ml cup</span></li>
+            <li><span class="brew-num">100°C</span><span class="brew-what">water at a rolling boil</span></li>
+            <li><span class="brew-num">3–4 min</span><span class="brew-what">steep, longer for a stronger cup</span></li>
+            <li><span class="brew-num">+ milk</span><span class="brew-what">and sugar to taste, then enjoy</span></li>
+          </ol>
+        </div>
+      </div>
+
+    <!-- ============ Price list pop-up (copied from the company price list) ============ -->
+    <dialog class="price-dialog" id="price-dialog" aria-labelledby="price-title">
+      <div class="pl-card">
+        <button class="pl-close" type="button" id="price-close" aria-label="Close price list">×</button>
+        <span class="corner tl" aria-hidden="true"></span><span class="corner tr" aria-hidden="true"></span>
+        <span class="corner bl" aria-hidden="true"></span><span class="corner br" aria-hidden="true"></span>
+        <p class="pl-company">Three Leaves Tea Company</p>
+        <h2 class="pl-title" id="price-title">Price List</h2>
+        <div class="pl-scroll" tabindex="0" aria-label="Price table, scroll sideways on small screens">
+          <table class="pl-table">
+            <thead>
+              <tr>
+                <th scope="col">Item</th>
+                <th scope="col">SKU</th>
+                <th scope="col">Distributor<br>Price</th>
+                <th scope="col">Wholesale<br>Price</th>
+                <th scope="col">Retail<br>Price</th>
+                <th scope="col">MRP</th>
+              </tr>
+            </thead>
+            <tbody>
+                <tr>
+                  <th scope="row">DeepRadha Premium <span>(Pouch)</span></th>
+                  <td class="pl-sku">1 kg</td>
+                  <td>₹310</td><td>₹315</td><td>₹340</td><td class="pl-mrp">₹390</td>
+                </tr>
+                <tr>
+                  <th scope="row">DeepRadha Premium <span>(Pouch)</span></th>
+                  <td class="pl-sku">250 gm</td>
+                  <td>₹315</td><td>₹320</td><td>₹345</td><td class="pl-mrp">₹105</td>
+                </tr>
+                <tr>
+                  <th scope="row">DeepRadha Premium <span>(Pouch)</span></th>
+                  <td class="pl-sku">25 gm</td>
+                  <td>₹6.50</td><td>₹6.80</td><td>₹7</td><td class="pl-mrp">₹10</td>
+                </tr>
+                <tr>
+                  <th scope="row">DeepRadha Premium <span>(Pouch)</span></th>
+                  <td class="pl-sku">12.5 gm</td>
+                  <td>₹3.10</td><td>₹3.25</td><td>₹3.50</td><td class="pl-mrp">₹5</td>
+                </tr>
+                <tr>
+                  <th scope="row">DeepRadha Premium <span>(Jar)</span></th>
+                  <td class="pl-sku">250 gm</td>
+                  <td>₹345</td><td>₹350</td><td>₹370</td><td class="pl-mrp">₹120</td>
+                </tr>
+                <tr>
+                  <th scope="row">DeepRadha Gold <span>(Pouch)</span></th>
+                  <td class="pl-sku">250 gm</td>
+                  <td>₹210</td><td>₹215</td><td>₹230</td><td class="pl-mrp">₹85</td>
+                </tr>
+                <tr>
+                  <th scope="row">DeepRadha Gold <span>(Pouch)</span></th>
+                  <td class="pl-sku">1 kg</td>
+                  <td>₹205</td><td>₹210</td><td>₹225</td><td class="pl-mrp">₹315</td>
+                </tr>
+                <tr>
+                  <th scope="row">DeepRadha Gold <span>(Jar)</span></th>
+                  <td class="pl-sku">3 kg</td>
+                  <td>₹585</td><td>₹590</td><td>₹615</td><td class="pl-mrp">₹870</td>
+                </tr>
+                <tr>
+                  <th scope="row">DeepRadha Gold <span>(Jar)</span></th>
+                  <td class="pl-sku">1 kg</td>
+                  <td>₹215</td><td>₹220</td><td>₹240</td><td class="pl-mrp">₹295</td>
+                </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="pl-discount">
+          <p class="pl-discount-title">Special Discount <span>(for a limited period)</span></p>
+          <ul>
+            <li>On purchase of above 100 kg <strong>2%</strong></li>
+            <li>On purchase of above 200 kg <strong>2.5%</strong></li>
+            <li>On purchase of above 300 kg <strong>3%</strong></li>
+          </ul>
+        </div>
+        <p class="pl-foot">All prices in ₹. For orders, call <a href="tel:+919433058878">+91 9433058878</a>.</p>
+      </div>
+    </dialog>
+    </section>
+
+    <!-- ============ Gallery ============ -->
+    <section class="section page gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Gallery</p>
+          <h2 id="gallery-title">Our teas, from leaf to cup</h2>
+        </div>
+
+        <!-- Filter buttons: show everything, only our packs, or only raw tea -->
+        <div class="sc-filters" role="group" aria-label="Filter gallery">
+          <button type="button" class="sc-filter" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="sc-filter" data-filter="packs" aria-pressed="false">Our Packs</button>
+          <button type="button" class="sc-filter" data-filter="raw" aria-pressed="false">Raw Tea</button>
+        </div>
+
+        <!-- Product showcase. Raw tea photos are public domain / CC0 (Wikimedia Commons), no credit required. -->
+        <div class="showcase">
+          <figure class="sc-item sc-product" data-cat="packs">
+            <button class="sc-media" type="button" data-full="assets/images/deepradha-gold-poster.jpg" data-caption="DeepRadha Gold" aria-label="View larger: DeepRadha Gold">
+              <img src="assets/images/deepradha-gold-poster.jpg" alt="DeepRadha Gold tea pack artwork" width="1100" height="1429" loading="lazy" decoding="async">
+            </button>
+            <figcaption>
+              <span class="sc-tag">Our pack</span>
+              <span class="sc-name">DeepRadha Gold</span>
+              <span class="sc-note">Strong and malty, made for rich milk chai</span>
+            </figcaption>
+          </figure>
+          <figure class="sc-item sc-product" data-cat="packs">
+            <button class="sc-media" type="button" data-full="assets/images/deepradha-premium-poster.jpg" data-caption="DeepRadha Premium" aria-label="View larger: DeepRadha Premium">
+              <img src="assets/images/deepradha-premium-poster.jpg" alt="DeepRadha Premium tea and Gold pack banner" width="1476" height="1122" loading="lazy" decoding="async">
+            </button>
+            <figcaption>
+              <span class="sc-tag">Our pack</span>
+              <span class="sc-name">DeepRadha Premium</span>
+              <span class="sc-note">Brisk and aromatic, the everyday cup</span>
+            </figcaption>
+          </figure>
+          <figure class="sc-item sc-raw" data-cat="raw">
+            <button class="sc-media" type="button" data-full="assets/images/raw-tea-bush.jpg" data-caption="On the bush" aria-label="View larger: On the bush">
+              <img src="assets/images/raw-tea-bush.jpg" alt="Fresh green tea leaves growing on tea bushes under a blue sky" width="960" height="720" loading="lazy" decoding="async">
+            </button>
+            <figcaption>
+              <span class="sc-tag">Raw tea</span>
+              <span class="sc-name">On the bush</span>
+              <span class="sc-note">Fresh shoots of Camellia sinensis</span>
+            </figcaption>
+          </figure>
+          <figure class="sc-item sc-raw" data-cat="raw">
+            <button class="sc-media" type="button" data-full="assets/images/raw-tea-leaves.jpg" data-caption="The leaf" aria-label="View larger: The leaf">
+              <img src="assets/images/raw-tea-leaves.jpg" alt="Close-up of glossy tea leaves with serrated edges and new buds" width="960" height="720" loading="lazy" decoding="async">
+            </button>
+            <figcaption>
+              <span class="sc-tag">Raw tea</span>
+              <span class="sc-name">The leaf</span>
+              <span class="sc-note">Glossy, serrated, full of flavour</span>
+            </figcaption>
+          </figure>
+          <figure class="sc-item sc-raw" data-cat="raw">
+            <button class="sc-media" type="button" data-full="assets/images/raw-loose-leaf.jpg" data-caption="Dried black leaf" aria-label="View larger: Dried black leaf">
+              <img src="assets/images/raw-loose-leaf.jpg" alt="A pile of dried loose black tea leaves" width="960" height="612" loading="lazy" decoding="async">
+            </button>
+            <figcaption>
+              <span class="sc-tag">Raw tea</span>
+              <span class="sc-name">Dried black leaf</span>
+              <span class="sc-note">Withered, rolled and dried</span>
+            </figcaption>
+          </figure>
+          <figure class="sc-item sc-raw" data-cat="raw">
+            <button class="sc-media" type="button" data-full="assets/images/raw-masala-chai.jpg" data-caption="Masala chai" aria-label="View larger: Masala chai">
+              <img src="assets/images/raw-masala-chai.jpg" alt="A cup of milky masala chai with cardamom, cinnamon, cloves, ginger and biscuits" width="960" height="720" loading="lazy" decoding="async">
+            </button>
+            <figcaption>
+              <span class="sc-tag">In the cup</span>
+              <span class="sc-name">Masala chai</span>
+              <span class="sc-note">With cardamom, ginger and cinnamon</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- Lightbox -->
+      <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+        <button class="lb-close" type="button" id="lb-close" aria-label="Close image">×</button>
+        <img id="lb-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="">
+        <p id="lb-cap"></p>
+      </dialog>
+    </section>
+
+    <!-- ============ Testimonials ============
+         Customer reviews supplied by the business. Named reviewers are shown with
+         their place; the others are shown by place only. -->
+    <section class="section page testimonials" id="testimonials" aria-labelledby="t-title">
+      <!-- Full-width tea garden photo behind the reviews, with a slow zoom.
+           Photo: tea garden in Dibrugarh, Assam (Wikimedia Commons), CC0 public domain, no credit required. -->
+      <div class="scene tg-scene" id="tg-scene" aria-hidden="true">
+        <div class="tg-photo">
+          <img src="assets/images/tea-garden-1280.jpg"
+               srcset="assets/images/tea-garden-1280.jpg 1280w, assets/images/tea-garden-1920.jpg 1920w"
+               sizes="100vw" alt="" width="1920" height="1440" loading="lazy" decoding="async">
+        </div>
+        <div class="tg-shade"></div>
+      </div>
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Reviews</p>
+          <h2 id="t-title">What tea lovers say</h2>
+        </div>
+        <div class="t-grid">
+          <figure class="t-card">
+            <blockquote>“The tea has a really nice aroma and a refreshing taste. It's become a part of my everyday morning routine.”</blockquote>
+            <figcaption>Prasenjit Paul<span>Jadavpur, Kolkata</span></figcaption>
+          </figure>
+          <figure class="t-card">
+            <blockquote>“I've tried quite a few tea brands, but I really liked the taste of DeepRadha. Perfect for everyday tea lovers.”</blockquote>
+            <figcaption>Sourav Roy<span>Santoshpur, Kolkata</span></figcaption>
+          </figure>
+          <figure class="t-card">
+            <blockquote>“The taste is smooth, and the aroma is lovely. My family enjoyed it too!”</blockquote>
+            <figcaption>Anuradha Sarkar<span>Dhubri, Assam</span></figcaption>
+          </figure>
+          <figure class="t-card">
+            <blockquote lang="bn">“চায়ের স্বাদ আর গন্ধ দুটোই খুব ভালো। সকালে এক কাপ DeepRadha চা না হলে দিনটাই যেন শুরু হয় না!”</blockquote>
+            <figcaption>Mijanoor Rahman<span>Malda</span></figcaption>
+          </figure>
+          <figure class="t-card">
+            <blockquote>“I loved the flavour! The tea tastes rich and refreshing, just the way I like my evening chai.”</blockquote>
+            <figcaption>Anupam Das<span>Assam</span></figcaption>
+          </figure>
+          <figure class="t-card">
+            <blockquote lang="bn">“চা-টা খেতে বেশ ভালো। সুন্দর একটা ফ্লেভার আছে, রোজকার চায়ের জন্য খুব ভালো লেগেছে।”</blockquote>
+            <figcaption>Lipika Roy<span>Kolkata</span></figcaption>
+          </figure>
+          <figure class="t-card">
+            <blockquote>“Really nice tea! Loved the aroma and taste. Will definitely buy again.”</blockquote>
+            <figcaption>Arun Biswas<span>Malda</span></figcaption>
+          </figure>
+          <figure class="t-card">
+            <blockquote lang="hi">“चाय का स्वाद और खुशबू दोनों ही बहुत अच्छे हैं। सुबह की शुरुआत अब इसी चाय के साथ होती है। घर में सबको बहुत पसंद आई!”</blockquote>
+            <figcaption>Shivam Singh<span>Kolkata</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section page faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-grid">
+        <div class="section-head">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title">Questions, answered</h2>
+          <p>Can't find what you need? <a class="text-link" href="#contact">Write to us</a>.</p>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>What's the difference between Gold and Premium?</summary>
+            <p>Gold is our strongest, maltiest blend, made for rich milk tea. Premium is brisker and more aromatic, a great everyday cup with or without milk.</p>
+          </details>
+          <details>
+            <summary>Is DeepRadha tea certified?</summary>
+            <p>Yes. Three Leaves Tea Company is ISO certified for food safety management, and our products are packed under an FSSAI licence printed on every pack.</p>
+          </details>
+          <details>
+            <summary>Where can I buy DeepRadha?</summary>
+            <p>DeepRadha is available through local retailers and distributors. Contact us to find a stockist near you.</p>
+          </details>
+          <details>
+            <summary>I own a shop. Can I stock DeepRadha?</summary>
+            <p>We'd love to hear from you. Send your shop name, location and expected monthly volume to our email and our team will share distributor terms.</p>
+          </details>
+          <details>
+            <summary>How should I store my tea?</summary>
+            <p>Keep it in an airtight container, away from moisture, heat, sunlight and strong smells such as spices. Close the pack tightly after every use.</p>
+          </details>
+          <details>
+            <summary>How much tea should I use per cup?</summary>
+            <p>About one level teaspoon (2.5 g) per 150 ml cup. Boil for 3–4 minutes, add milk and sugar to taste, and adjust the strength the way you like it.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Contact ============ -->
+    <section class="section page contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let's share a cup</h2>
+          <p>For suggestions, complaints, compliments or stockist enquiries, reach us here.</p>
+        </div>
+        <ul class="contact-list">
+          <li>
+            <span class="c-label">Packed by</span>
+            <address>Three Leaves Tea Company<br>Milanpally, Siliguri<br>Dist. Darjeeling, West Bengal, India</address>
+          </li>
+          <li>
+            <span class="c-label">Email</span>
+            <!-- TODO: confirm this address; it was read from the footer banner -->
+            <span class="c-value">threeleaves2020@gmail.com</span>
+          </li>
+          <li>
+            <span class="c-label">Phone / WhatsApp</span>
+            <span class="c-value"><a href="tel:+919433058878">+91 9433058878</a> / <a href="tel:+918918003728">8918003728</a> / <a href="tel:+919832510250">9832510250</a></span>
+          </li>
+          <li>
+            <span class="c-label">Hours</span>
+            <span class="c-value">Mon–Sat, 09:00–18:00 IST</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+    <!-- Ticker ribbon: scrolls sideways, speeds up and reverses with page scroll -->
+    <div class="ribbon ribbon-dark" data-dir="-1" aria-hidden="true">
+      <div class="rb-track"><div class="rb-group"><span class="rb-item">Freshness in Every Cup</span><span class="rb-dot" aria-hidden="true"></span><span class="rb-item">Pure Tea for Greater Refreshment</span><span class="rb-dot" aria-hidden="true"></span><span class="rb-item">ISO Certified</span><span class="rb-dot" aria-hidden="true"></span><span class="rb-item">Packed in Siliguri, Darjeeling</span><span class="rb-dot" aria-hidden="true"></span><span class="rb-item">Every Sip, a Sunrise</span><span class="rb-dot" aria-hidden="true"></span></div></div>
+    </div>
+
+  <!-- ============ Footer ============ -->
+  <footer class="site-footer">
+    <!-- Pack-information strip, rebuilt as real text (sharp on every screen).
+         Logos are cut unchanged from the supplied footer artwork. -->
+    <div class="pack-strip">
+      <div class="wrap pack-inner">
+        <div class="pk-by">
+          <p class="pk-label">Packed by:</p>
+          <p class="pk-name">Three Leaves Tea Company</p>
+          <p class="pk-addr">Milanpally, Siliguri,<br>Dist.: Darjeeling</p>
+        </div>
+        <div class="pk-help">
+          <img src="assets/images/logo-helpline.png" alt="" width="82" height="88" loading="lazy" decoding="async">
+          <p>For any suggestions, complaints or compliments please contact us at:<br>
+            <!-- TODO: confirm this email address -->
+            <strong>threeleaves2020@gmail.com</strong></p>
+        </div>
+        <div class="pk-fssai">
+          <img src="assets/images/logo-fssai.png" alt="FSSAI" width="185" height="92" loading="lazy" decoding="async">
+          <!-- TODO: confirm the FSSAI licence number against your licence certificate -->
+          <p>Lic. No.: 12821006000106</p>
+        </div>
+        <div class="pk-marks">
+          <img src="assets/images/logo-clean-green.svg" alt="Keep Your City Clean &amp; Green" width="160" height="152" loading="lazy" decoding="async">
+          <img src="assets/images/logo-make-in-india.png" alt="Make in India" width="239" height="115" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">DeepRadha Tea</p>
+        <p>Every Sip, a Sunrise.</p>
+      </div>
+      <!-- TODO: replace each # with your real social profile URL -->
+      <ul class="social" aria-label="Social media">
+        <li><a href="#" aria-label="DeepRadha on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg></a></li>
+        <li><a href="#" aria-label="DeepRadha on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.5 5.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg></a></li>
+        <li><a href="#" aria-label="DeepRadha on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.3-1.2.4-2.5.4-3.8s-.1-2.6-.4-3.8zM10 15.2V8.8l5.2 3.2-5.2 3.2z"/></svg></a></li>
+        <li><a href="https://wa.me/919433058878" target="_blank" rel="noopener" aria-label="Chat with DeepRadha on WhatsApp at +91 9433058878"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a></li>
+      </ul>
+      <p class="copyright">© <span id="year">2026</span> DeepRadha Tea · Three Leaves Tea Company. All rights reserved. DeepRadha™ is a trademark of its owner.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
