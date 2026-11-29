@@ -867,6 +867,7 @@ a { color: inherit; }
 .is-placeholder { color: var(--cream-300); font-style: italic; }
 .c-value a[href^="tel:"], .c-value a[href^="mailto:"] { text-decoration: none; overflow-wrap: anywhere; }
 .c-value a[href^="tel:"]:hover, .c-value a[href^="mailto:"]:hover { color: var(--gold-400); }
+.c-value a[href^="tel:"] { white-space: nowrap; overflow-wrap: normal; }
 .pk-help strong a { color: inherit; text-decoration: none; }
 .pk-help strong a:hover { text-decoration: underline; }
 @media (min-width: 860px) { .contact-grid { grid-template-columns: 1fr 1fr; gap: 4rem; } }
