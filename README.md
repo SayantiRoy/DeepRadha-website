@@ -56,7 +56,6 @@ python -m http.server 8000
 
 These items are marked with `TODO` or "Placeholder" in the code:
 
-- [ ] **Email**: `threeleaves2020@gmail.com` was read from the footer banner. Please confirm it's correct (it appears in Contact and in the yellow footer strip).
 - [ ] **FSSAI licence number**: `12821006000106` was read from a blurry image. Check it against your licence certificate.
 - [ ] **Social links**: replace each `href="#"` in the footer with your real Facebook, Instagram and YouTube links (WhatsApp is done).
 - [ ] **Domain**: replace `https://www.example.com/` in the `canonical` and `og:` tags in `index.html` with your real domain.
